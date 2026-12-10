@@ -1,0 +1,17 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f7f2;
+  color: #222;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.6;
+}
+header, nav { background: #990000; color: white; padding: 15px; }
+nav a { color: white; margin-right: 15px; font-weight: bold; }
+h1, h2 { color: #990000; }
+section { margin-bottom: 40px; }
+img { max-width: 100%; height: auto; }
+iframe { width: 100%; max-width: 100%; border: 1px solid #ccc; }
+figure { margin: 20px 0; }
+figcaption { font-style: italic; }
